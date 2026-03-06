@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="projects.html">My Projects</a></li>
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="contact.html">Contacts</a></li>
+  </ul>
+</nav>
+</header>
+
+<section class="section about-bg">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="popup">
+<h2>My Profile</h2>
+
+<img src="profile.jpg" class="profile-img">
+
+<p>Name: Markiucel Alvizo</p>
+<p>Course: BSCS</p>
+<p>Hobbies: Coding, Gaming</p>
+
+<button onclick="openModal()" class="btn">More Info</button>
+
+</div>
+
+</section>
+
+<div id="aboutModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal()">&times;</span>
+
+<h2>More About Me</h2>
+
+<div class="modal-body">
+
+<p>Hello! I'm <strong>Markiucel Alvizo</strong></p>
+
+<h3>Skills</h3>
+
+<div class="skill">
+<span>HTML</span>
+<div class="skill-bar">
+<div class="skill-fill" data-width="60%"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>CSS</span>
+<div class="skill-bar">
+<div class="skill-fill" data-width="50%"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>JavaScript</span>
+<div class="skill-bar">
+<div class="skill-fill" data-width="40%"></div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<footer>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

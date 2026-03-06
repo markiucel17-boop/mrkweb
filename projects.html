@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="projects.html">My Projects</a></li>
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="contact.html">Contacts</a></li>
+  </ul>
+</nav>
+</header>
+
+<section class="section projects-bg">
+<h2 class="section-title">My Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card">
+<img src="picture1.jpg">
+<h3>ESP-32 CAM ROBOT CAR</h3>
+<p>For Embedded System Final Project, we build a robot and added code to make it move</p>
+<button onclick="openVideo('video1.mp4')">View</button>
+</div>
+
+<div class="project-card">
+<img src="picture2.jpg">
+<h3>TYPE OF SHOTS</h3>
+<p>FOr Multimedia Systems Project i recorded videos using different types of shots and camera angles</p>
+<button onclick="openVideo('video2.mp4')">View</button>
+</div>
+
+<div class="project-card">
+<img src="picture3.jpg">
+<h3>ACTIVITY3</h3>
+<p>Website I Created</p>
+<button onclick="openVideo('video3.mp4')">View</button>
+</div>
+
+<div class="project-card">
+<img src="picture4.jpg">
+<h3>ACTIVITY2</h3>
+<p>This is the second activity where i created a website</p>
+<button onclick="openVideo('video4.mp4')">View</button>
+</div>
+
+</div>
+</section>
+
+
+<div id="videoModal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeVideo()">&times;</span>
+<h2>Project Video</h2>
+<video id="projectVideo" width="100%" controls></video>
+</div>
+</div>
+
+<footer>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
